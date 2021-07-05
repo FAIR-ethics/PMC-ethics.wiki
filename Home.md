@@ -10,3 +10,7 @@ Methodologically, our initial emphasis is on
 Thematically, we pilot these explorations with publications centred around stem cells and/ or biorepositories.
 
 You are most welcome to join in.
+
+# See also
+
+* [Wikidata:WikiProject Ethics](https://www.wikidata.org/wiki/Wikidata:WikiProject_Ethics)
